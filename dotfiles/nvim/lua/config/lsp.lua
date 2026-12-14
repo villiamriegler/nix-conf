@@ -24,7 +24,7 @@ vim.api.nvim_create_autocmd("LspProgress", {
     end,
 })
 
-require('copilot').setup()
+-- require('copilot').setup()
 require('blink.cmp').setup {
     -- 'default' (recommended) for mappings similar to built-in completions (C-y to accept)
     -- 'super-tab' for mappings similar to vscode (tab to accept)
@@ -73,4 +73,8 @@ require('blink.cmp').setup {
     --
     -- See the fuzzy documentation for more information
     fuzzy = { implementation = "prefer_rust" }
+}
+
+vim.lsp.enable {
+    "nixd"
 }
