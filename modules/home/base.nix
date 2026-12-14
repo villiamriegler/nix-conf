@@ -35,6 +35,7 @@
         firefox
         obsidian
         claude-code
+        codex
         slack
         spotify
         wl-clipboard

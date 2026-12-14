@@ -10,6 +10,11 @@
               inherit (prev.stdenv.hostPlatform) system;
               config.allowUnfree = true;
             }).claude-code;
+          codex =
+            (import inputs.nixpkgs-master {
+              inherit (prev.stdenv.hostPlatform) system;
+              config.allowUnfree = true;
+            }).codex;
         })
       ];
 

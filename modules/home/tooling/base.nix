@@ -10,12 +10,15 @@
         gh
         ast-grep
         python3
+        nodejs
         uv
 
         devenv
 
         easyrsa
         openvpn
+
+        nixd
       ];
     };
 }

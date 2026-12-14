@@ -22,9 +22,9 @@
       networking.hostName = "laptop-nixos"; # Define your hostname.
 
       window-managers.niri.settings.outputs = {
-        "HDMI-A-1" = {
-          mode = "3840x2160@59.997";
-          scale = 1.5;
+        "DP-1" = {
+          mode = "1920x1080@60.000";
+          scale = 1.0;
           position = _: {
             props = {
               x = 0;
@@ -32,9 +32,29 @@
             };
           };
         };
-        "DP-1" = {
-          mode = "3840x2160@59.997";
+        "HDMI-A-1" = {
+          mode = "2560x1440@59.951";
           scale = 1.5;
+          position = _: {
+            props = {
+              x = 1387;
+              y = 480;
+            };
+          };
+        };
+        "Dell Inc. DELL U2719D 3X3ZKS2" = {
+          mode = "2560x1440@59.951";
+          scale = 1.0;
+          position = _: {
+            props = {
+              x = 0;
+              y = 0;
+            };
+          };
+        };
+        "Dell Inc. DELL U2415 7MT0191U5PAU" = {
+          mode = "1920x1200@59.950";
+          scale = 1.0;
           position = _: {
             props = {
               x = 2560;
@@ -47,8 +67,8 @@
           scale = 1.25;
           position = _: {
             props = {
-              x = 2560;
-              y = 240;
+              x = 1472;
+              y = 1440;
             };
           };
           focus-at-startup = _: { };
